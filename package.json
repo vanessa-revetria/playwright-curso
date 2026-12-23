@@ -1,0 +1,21 @@
+{
+  "name": "playwright-curso",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.11",
+    "ajv": "^8.20.0",
+    "csv-parse": "^7.0.3",
+    "dotenv": "^18.0.10"
+  },
+  "directories": {
+    "test": "tests"
+  }
+}

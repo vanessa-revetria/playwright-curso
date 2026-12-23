@@ -1,0 +1,24 @@
+Clase 3 · Pruebas de API con Playwright
+
+1) Copiar la carpeta api/ dentro de playwright-curso (al lado de sauceDemo/).
+
+2) Instalar las librerías:
+   npm install -D ajv csv-parse
+
+3) Agregar al final del archivo .env:
+   # API (módulo 4)
+   API_USUARIO=emilys
+   API_CLAVE=emilyspass
+   USDA_API_KEY=DEMO_KEY
+
+4) En playwright.config.ts, dentro de projects, después de { name: 'setup', ... }:
+    {
+      // Pruebas de API: sin navegador y sin login de Sauce Demo
+      name: 'api',
+      testDir: './api/tests',
+      use: { baseURL: 'https://dummyjson.com' },
+    },
+
+5) Ejecutar:
+   npx playwright test --project=api
+   npx playwright show-report
